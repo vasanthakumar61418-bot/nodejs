@@ -1,0 +1,12 @@
+const os = require("os");
+console.log("OS platform:", os.platform());
+console.log("OS version:", os.release());
+console.log("CPU architecture:", os.arch());
+console.log("CPU core info:", os.cpus());
+console.log("CPU core info length:", os.cpus().length);
+console.log("Free memory:", os.freemem() / 1024 / 1024, "MB");
+console.log("Total memory:", os.totalmem() / 1024 / 1024, "MB");
+console.log("Total memory in GB:", Math.round(os.totalmem() / 1024 ** 3), "GB");
+console.log("Free memory in GB:", Math.round(os.freemem() / 1024 ** 3), "GB");
+console.log("Home dir:", os.homedir());
+console.log("Uptime:", os.uptime() / 60, "minutes");
